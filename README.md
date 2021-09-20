@@ -32,10 +32,10 @@ On top of standard Appium requirements Espresso driver also expects the followin
 
 ## Compose support
 
-This driver also support [Android compose test](https://developer.android.com/reference/kotlin/androidx/compose/ui/test/package-summary) partically since espresso driver v1.46.0.
-So far, `find an element`, `click`, `getText` and `getDisplayed` work.
+This driver supports [Android compose test](https://developer.android.com/reference/kotlin/androidx/compose/ui/test/package-summary) partically since espresso driver v1.46.0.
+So far, it supports  `find an element`, `click`, `getText` and `getDisplayed`.
 
-Please change `driver` via Settings API
+Please change `driver` as `compose` via Settings API to change the mode. [Test code](https://github.com/appium/appium-espresso-driver/blob/master/test/functional/commands/jetpack-compose-e2e-specs.js) is the example.
 
 ## Capabilities
 
