@@ -65,6 +65,12 @@ dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
     // additionalAppDependencies placeholder (don't change or delete this line)
 
+    implementation("com.google.android.material:material:1.0.0")
+    implementation("androidx.lifecycle:lifecycle-extensions:2.1.0")
+    implementation("org.reduxkotlin:redux-kotlin-jvm:0.5.5")
+    implementation("org.reduxkotlin:redux-kotlin-threadsafe-jvm:0.5.5")
+    implementation("org.reduxkotlin:redux-kotlin-thunk:0.5.5")
+
     testImplementation("org.powermock:powermock-api-mockito2:${Version.mocklib}")
     testImplementation("org.powermock:powermock-classloading-xstream:${Version.mocklib}")
     testImplementation("org.powermock:powermock-module-junit4-rule:${Version.mocklib}")
